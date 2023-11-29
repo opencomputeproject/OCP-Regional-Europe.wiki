@@ -1,3 +1,5 @@
+<img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/24cd30818216ea8a9fd54787ae3679fdcb409818.png" width="125" alt="European Regional Community logo" />
+
 # Welcome to the OCP European workstream WIKI!
 
 The monthly OCP EU project calls should help focusing on European market demands, since the current OCP approach is well approved in the hyperscale data centre market and mainly in the US.
