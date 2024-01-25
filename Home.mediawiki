@@ -24,7 +24,7 @@ This OCP European project calls are open to the public and we welcome all those 
 
 ==Project Leadership==
 
-* [mailto:Raul.Alvarez@ocproject.net Raul Alvarez] (Eisar)
+* [mailto:Raul.Alvarez@ocproject.net Raul Alvarez] (eisar)
 * EMEA workstream Benelux: [mailto:jeroen.burks@ocproject.net Jeroen Burks] (Thermoit)
 * EMEA workstream France: [mailto:francois.tournesac@ocproject.net François Tournesac] (Impleon)
 * EMEA workstream Iberia: [mailto:Raul.Alvarez@ocproject.net Raul Alvarez] (Independent)
