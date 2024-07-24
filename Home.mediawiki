@@ -28,8 +28,9 @@ This OCP European project calls are open to the public and we welcome all those 
 * EMEA workstream Benelux: [mailto:jeroen.burks@ocproject.net Jeroen Burks] (Thermoit)
 * EMEA workstream France: [mailto:francois.tournesac@ocproject.net François Tournesac] (Impleon)
 * EMEA workstream Iberia: [mailto:Raul.Alvarez@ocproject.net Raul Alvarez] (Independent)
-* EMEA workstream UK & Ireland: [mailto:stephan.hack@ocproject.net Stephan Hack] (Independent)
 * EMEA workstream Nordics & Iceland: [mailto:antti.laine@ocproject.net Antti Laine] (Independent)
+* EMEA workstream Spain & Portugal: [mailto:ruben.garcia@ocproject.net Rubén García] (Georg Fischer)
+* EMEA workstream UK & Ireland: [mailto:stephan.hack@ocproject.net Stephan Hack] (Independent)
 
 ==Project Calls==
 
@@ -80,7 +81,7 @@ Pls note that we have been offered by Tor Björn to visit their site in Lulea, S
 
 ==Regular OCP EU Workstream Calls:==
 
-This OCP European workstream group meets on the 2nd Tuesday of the month from 11:00-12 :00 o’clock (CET)
+This OCP European workstream group meets on the 2nd Tuesday of the month from 16:00-17:00 o’clock (CET) 
 
 If you cannot join some of the meetings, please remove specific meeting instances from your calendar, not the series. This way, you will always have access to the recurring calls.
 
@@ -92,15 +93,20 @@ Please subscribe to the mailing list here: https://ocp-all.groups.io/g/OCP-Europ
 
 For all public project calls, please refer to the following page: https://www.opencompute.org/projects/projects-calendar
 
-
 =Past Project Call Recordings=
+*[https://www.youtube.com/watch?v=XX1FVsXuJ0U OCP Project Call - Europe (Jul 09, 2024)]
+*[https://www.youtube.com/watch?v=1QPz5peHCDA OCP Project Call - Europe (Jun 11, 2024)]
+*[https://www.youtube.com/watch?v=fBUsqH2LvIs OCP Project Call - Europe (May 14, 2024)]
+*[https://www.youtube.com/watch?v=nT1kew1AFDc OCP Project Call - Europe (Apr 09, 2024)]
+*[https://www.youtube.com/watch?v=Y2wEDva1DMs OCP Project Call - Europe (Mar 14, 2024)]
+*[https://www.youtube.com/watch?v=fiEjdS-iZ-A OCP Project Call - Europe (Mar 12, 2024)]
 *[https://www.youtube.com/watch?v=MMp_1dJQn8I OCP Project Call - Europe (Feb 14, 2024)]
 *[https://www.youtube.com/watch?v=zFXtsHtA7Ho OCP Project Call - Europe (Feb 13, 2024)]
-*[https://www.youtube.com/watch?v=hSx1g1YtJGw OCP Project Call - Europe (Feb 01, 2024]
-*[https://www.youtube.com/watch?v=M1Gdk2uurI4 OCP Project Call - Europe (January 9, 2023)]
-*[https://www.youtube.com/watch?v=nlbFC-bsN4o OCP Project Call - Europe (December 12, 2023)]
-*[https://www.youtube.com/watch?v=Q1hgOXbyiTk OCP Project Call - Europe (November 14, 2023)]
-*[https://www.youtube.com/watch?v=KHI1tqE6BDU OCP Project Call - Europe (October 10, 2023)]
-*[https://www.youtube.com/watch?v=vV8lxoHeo2E OCP Project Call - Europe (September 12, 2023)]
-*[https://www.youtube.com/watch?v=DUGCDoWSl-I OCP Project Call - Europe (August 8, 2023)]
-*[https://www.youtube.com/watch?v=fBu9S3QRBa0 OCP Project Call - Europe (July 11, 2023)]
+*[https://www.youtube.com/watch?v=hSx1g1YtJGw OCP Project Call - Europe (Feb 01, 2024)]
+*[https://www.youtube.com/watch?v=M1Gdk2uurI4 OCP Project Call - Europe (Jan 09, 2023)]
+*[https://www.youtube.com/watch?v=nlbFC-bsN4o OCP Project Call - Europe (Dec 12, 2023)]
+*[https://www.youtube.com/watch?v=Q1hgOXbyiTk OCP Project Call - Europe (Nov 14, 2023)]
+*[https://www.youtube.com/watch?v=KHI1tqE6BDU OCP Project Call - Europe (Oct 10, 2023)]
+*[https://www.youtube.com/watch?v=vV8lxoHeo2E OCP Project Call - Europe (Sep 12, 2023)]
+*[https://www.youtube.com/watch?v=DUGCDoWSl-I OCP Project Call - Europe (Aug 08, 2023)]
+*[https://www.youtube.com/watch?v=fBu9S3QRBa0 OCP Project Call - Europe (Jul 11, 2023)]
