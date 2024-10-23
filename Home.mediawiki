@@ -24,11 +24,11 @@ This OCP European project calls are open to the public and we welcome all those 
 
 ==Project Leadership==
 
-* [mailto:Raul.Alvarez@ocproject.net Raul Alvarez] (eisar)
+* [mailto:Raul.Alvarez@ocproject.net Raul Alvarez] (OCP)
 * [mailto:jeroen.burks@ocproject.net Jeroen Burks] (Thermoit)
-* EMEA workstream Benelux: [mailto:jeroen.burks@ocproject.net Jeroen Burks] (Thermoit)
-* EMEA workstream France: [mailto:francois.tournesac@ocproject.net François Tournesac] (Impleon)
-* EMEA workstream Southern Europe: [mailto:ruben.garcia@ocproject.net Rubén García] (Georg Fischer)
+* EMEA Regional Lead Benelux: [mailto:jeroen.burks@ocproject.net Jeroen Burks] (Thermoit)
+* EMEA Regional Lead France: [mailto:francois.tournesac@ocproject.net François Tournesac] (Impleon)
+* EMEA Regional Lead Southern Europe: [mailto:ruben.garcia@ocproject.net Rubén García] (Georg Fischer)
 
 ==Project Calls==
 
